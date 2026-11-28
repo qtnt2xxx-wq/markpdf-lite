@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MarkPDF Lite - Markdown to PDF in your browser</title>
+<meta name="description" content="Free, private, client-side Markdown to PDF converter. No upload, no server, no tracking."/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="https://cdn.jsdelivr.net/npm/markdown-it@13.0.1/dist/markdown-it.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+<header class="hero">
+<h1>MarkPDF <span class="accent">Lite</span></h1>
+<p class="tagline">Convert Markdown to a clean PDF &mdash; 100% in your browser. No upload, no tracking, no server.</p>
+</header>
+<main class="layout">
+<section class="pane">
+<div class="pane-head"><h2>Markdown</h2><button id="clearBtn" type="button">Clear</button></div>
+<textarea id="md" spellcheck="false" placeholder="# Paste or type Markdown here..."></textarea>
+</section>
+<section class="pane">
+<div class="pane-head"><h2>Preview / PDF</h2><button id="pdfBtn" type="button">Download PDF</button></div>
+<div id="preview" class="preview"><div class="doc" id="doc"></div></div>
+</section>
+</main>
+<footer>100% client-side &middot; Your text never leaves this page.</footer>
+<script src="app.js"></script>
+</body>
+</html>
